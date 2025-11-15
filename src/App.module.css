@@ -1,0 +1,72 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #020617;
+  color: #f9fafb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.app__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: #0b1120;
+  border-bottom: 1px solid #1f2937;
+}
+
+.app__title {
+  margin: 0;
+  font-size: 1.4rem;
+  text-decoration: none;
+  color: #e5e7eb;
+}
+
+/* NAV LINKS – better contrast */
+.app__nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.app__nav-link {
+  text-decoration: none;
+  color: #e5e7eb; /* high contrast */
+  font-weight: 500;
+  opacity: 0.7;
+}
+
+.app__nav-link--active {
+  color: #ffffff;
+  opacity: 1;
+  border-bottom: 2px solid #38bdf8;
+}
+
+.app__nav-link:hover {
+  opacity: 1;
+}
+
+/* MAIN LAYOUT */
+.app__main {
+  flex: 1;
+  padding: 2rem;
+  max-width: 960px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* LOADING – move to bottom-right & don't block clicks */
+.app__loading {
+  position: fixed;
+  bottom: 1rem;
+  right: 1rem;
+  z-index: 50;
+  pointer-events: none; /* clicks pass through to buttons underneath */
+}
+
+.app__error {
+  max-width: 960px;
+  margin: 1rem auto 0;
+  padding: 0 2rem;
+}
